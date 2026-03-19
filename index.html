@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Digital Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2>RynovaX</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Build Your Future With Technology 🚀</h1>
+  <p>We create websites, apps & teach modern skills</p>
+  <button onclick="goToSection('services')">Explore</button>
+</section>
+
+<!-- About -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>We are a digital company helping students and businesses grow with modern technology and creative ideas.</p>
+</section>
+
+<!-- Courses -->
+<section id="courses">
+  <h2>Our Courses</h2>
+  <div class="box-container">
+
+    <div class="box">
+      <h3>Web Development</h3>
+      <p>Learn HTML, CSS, JavaScript step by step.</p>
+    </div>
+
+    <div class="box">
+      <h3>App Development</h3>
+      <p>Build Android apps easily.</p>
+    </div>
+
+    <div class="box">
+      <h3>UI/UX Design</h3>
+      <p>Design modern and user-friendly interfaces.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="box-container">
+
+    <div class="box">
+      <h3>Website Design</h3>
+      <p>Professional websites for businesses.</p>
+    </div>
+
+    <div class="box">
+      <h3>App Development</h3>
+      <p>Mobile apps for Android & iOS.</p>
+    </div>
+
+    <div class="box">
+      <h3>Digital Marketing</h3>
+      <p>Grow your business online.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return sendMessage()">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
